@@ -1,12 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 @layer base {
   body {
-    @apply bg-[#030712] text-slate-100 font-sans min-h-screen selection:bg-brand-purple selection:text-white antialiased overflow-x-hidden;
+    @apply bg-[#030712] text-slate-100 font-sans min-h-screen selection:bg-purple-600 selection:text-white antialiased overflow-x-hidden;
   }
 }
 
@@ -15,13 +12,16 @@
   width: 6px;
   height: 6px;
 }
+
 ::-webkit-scrollbar-track {
   background: #030712;
 }
+
 ::-webkit-scrollbar-thumb {
   background: rgba(124, 58, 237, 0.2);
   border-radius: 10px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(124, 58, 237, 0.5);
 }

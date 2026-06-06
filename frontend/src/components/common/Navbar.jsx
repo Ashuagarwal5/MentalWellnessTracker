@@ -1,7 +1,7 @@
 import React, { useContext, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../../context/AuthContext';
-import { FiMenu, FiX, FiLogOut, FiUser, FiFlame, FiAward, FiSettings } from 'react-icons/fi';
+import { FiMenu, FiX, FiLogOut, FiUser, FiActivity, FiAward, FiSettings } from 'react-icons/fi';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const Navbar = ({ onMenuToggle }) => {
@@ -45,7 +45,7 @@ const Navbar = ({ onMenuToggle }) => {
             className="flex items-center space-x-1.5 px-3 py-1 bg-amber-500/10 border border-amber-500/20 text-amber-400 rounded-full text-xs font-semibold select-none cursor-pointer"
             title="Your consecutive check-in streak!"
           >
-            <FiFlame className="w-4 h-4 text-amber-500 fill-amber-500 animate-pulse" />
+            <FiActivity className="w-4 h-4 text-amber-500 fill-amber-500 animate-pulse" />
             <span>{stats.checkInStreak || 0} Day Streak</span>
           </motion.div>
 

@@ -48,9 +48,8 @@ const Sidebar = ({ isOpen, onClose }) => {
 
       {/* Sidebar Container */}
       <aside
-        className={`fixed top-16 bottom-0 left-0 w-64 glass-panel border-r border-white/5 transition-transform duration-300 ease-in-out z-40 md:translate-x-0 ${
-          isOpen ? 'translate-x-0' : '-translate-x-full'
-        }`}
+        className={`fixed top-16 bottom-0 left-0 w-64 glass-panel border-r border-white/5 transition-transform duration-300 ease-in-out z-40 md:translate-x-0 ${isOpen ? 'translate-x-0' : '-translate-x-full'
+          }`}
       >
         <div className="flex flex-col h-full justify-between p-4">
           <ul className="space-y-1.5">
@@ -62,11 +61,10 @@ const Sidebar = ({ isOpen, onClose }) => {
                   <NavLink
                     to={link.path}
                     onClick={onClose}
-                    className={`flex items-center space-x-3 px-4 py-3 rounded-xl text-sm font-medium transition duration-200 relative group ${
-                      isActive
+                    className={`flex items-center space-x-3 px-4 py-3 rounded-xl text-sm font-medium transition duration-200 relative group ${isActive
                         ? 'text-white bg-gradient-to-r from-brand-purple/20 to-brand-blue/10 border border-brand-purple/30'
                         : 'text-slate-400 hover:text-white hover:bg-white/5'
-                    }`}
+                      }`}
                   >
                     {isActive && (
                       <motion.div
@@ -76,11 +74,10 @@ const Sidebar = ({ isOpen, onClose }) => {
                       />
                     )}
                     <Icon
-                      className={`w-5 h-5 transition-colors duration-200 ${
-                        isActive
+                      className={`w-5 h-5 transition-colors duration-200 ${isActive
                           ? 'text-brand-purple'
                           : 'text-slate-400 group-hover:text-slate-200'
-                      }`}
+                        }`}
                     />
                     <span>{link.name}</span>
                   </NavLink>
@@ -96,7 +93,7 @@ const Sidebar = ({ isOpen, onClose }) => {
             </span>
           </div>
         </div>
-      </</aside>
+      </aside>
     </>
   );
 };

@@ -5,12 +5,11 @@ import { AppContext } from '../context/AppContext';
 import { motion } from 'framer-motion';
 import {
   FiSmile,
-  FiFlame,
+  FiActivity,
   FiBook,
   FiTrendingUp,
-  FiShieldAlert,
+  FiAlertTriangle,
   FiDroplet,
-  FiActivity,
   FiPlus,
   FiArrowRight,
 } from 'react-icons/fi';
@@ -167,7 +166,7 @@ const Dashboard = () => {
               Burnout Risk
             </span>
             <div className={`inline-flex items-center space-x-1.5 px-3 py-1 rounded-full border text-xs font-bold ${burnoutStyles[burnoutRiskStatus]}`}>
-              <FiShieldAlert className="w-4 h-4" />
+              <FiAlertTriangle className="w-4 h-4" />
               <span>{burnoutRiskStatus} Risk</span>
             </div>
           </div>
